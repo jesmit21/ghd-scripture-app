@@ -1,0 +1,1 @@
+# ghd-scripture-app
